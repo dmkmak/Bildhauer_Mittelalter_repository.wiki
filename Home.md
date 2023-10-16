@@ -8,3 +8,6 @@ Die Forschung zu Künstlern im Mittelalter muss mit fehlenden oder wagen Informa
 Die wichtigsten Informationen zu den einzelnen Künstlern erhalten wir aufgrund einzelner Kunstwerke, die aufgrund von Inschriften oder weiteren Informationen einem bestimmten Künstler zugeordnet werden können. Anhand dieser Kunstwerke können beispiele soziale Netzwerke oder die Reisetätigkeiten von Künstlern sichtbar gemacht werden – zwei Aspekte, die für die Entwicklung von innovativen Bildprogrammen bedeutend sind.
 
 ## [Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/Information-Catalogue)
+
+## [Beziehung zwischen Objekten](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/Beziehung-zwischen-Objekten)
+
