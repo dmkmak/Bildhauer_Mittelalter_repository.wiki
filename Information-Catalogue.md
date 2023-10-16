@@ -4,9 +4,10 @@
 * Name / Notname
 * Alternativer Name 1
 * Alternativer Name 2
-* Geburtsdatum
+* Geburtsdatum (vor)
+* Geburtsdatum (um)
 * Geburtsort
-* Jahr des Todes
+* Jahr des Todes (um)
 * Verstorben in
 
 
@@ -16,6 +17,7 @@
 * Herkunft der Mutter
 * Name Geschwister 1
 * Name Geschwister 2
+
 
 * Name des Kunstwerk 
 * Typ des Kunstwerks 
