@@ -6,4 +6,4 @@ Künstler haben im Mittelalter häufig in Werkstätten gearbeitet, sind von Auft
 
 Die Forschung zu Künstlern im Mittelalter muss mit fehlenden oder wagen Informationen zurecht kommen. Diese Schwierigkeit zeigt sich bereits anhand der Namen und weiterer fehlenden biografischen Daten. Die wichtigsten Informationen zu den einzelnen Künstlern erhalten wir aufgrund einzelner Kunstwerke, die aufgrund von Inschriften oder weiteren Informationen einem bestimmten Künstler zugeordnet werden können. Anhand dieser Kunstwerke können beispiele soziale Netzwerke oder die Reisetätigkeiten von Künstlern sichtbar gemacht werden – zwei Aspekte, die für die Entwicklung von innovativen Bildprogrammen bedeutend sind.
 
-[Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/Information-Catalogue)
+## [Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/Information-Catalogue)
