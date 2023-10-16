@@ -1,6 +1,6 @@
 ## Information Catalogue
 
-
+### Person
 * Name / Notname
 * Alternativer Name 1
 * Alternativer Name 2
@@ -11,6 +11,7 @@
 * Verstorben in
 
 
+### Verwandtschaft
 * Name des Vaters
 * Herkunft des Vaters
 * Name der Mutter
@@ -19,10 +20,20 @@
 * Name Geschwister 2
 
 
+### Beziehung
+* Werkstatt
+* Bauhütte
+* Umfeld
+* Schüler von
+
+
+### Kunstwerk
 * Name des Kunstwerk 
 * Typ des Kunstwerks 
 * Bildthema des Kunstwerkes 
 * Produktionsort 
 * Aufbewahrungsort 
-* Stiftende Institution 
-* Stiftende Person
+* Stifter:in 
+
+
+
