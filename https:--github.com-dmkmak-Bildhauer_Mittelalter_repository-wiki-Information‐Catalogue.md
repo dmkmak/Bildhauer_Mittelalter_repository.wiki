@@ -1,0 +1,1 @@
+[Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/Information-Catalogue)
