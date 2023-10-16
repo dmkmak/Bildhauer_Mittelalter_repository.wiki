@@ -1,3 +1,5 @@
+## Beziehung zwischen Objekten
+
 * **Künstler** wird an einem **Ort** geboren.
 * **Künstler** ist Sohn von **Vater**.
 * **Künstler** lernt bei einem **Künstler**.
