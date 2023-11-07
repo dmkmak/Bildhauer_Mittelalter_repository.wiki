@@ -15,6 +15,5 @@ organisation / institution (pk_organisation / institution, fk_geographical place
 
 geographical place (pk_geographical place, name, definition, longitude, latitude)
 
-institution (pk_name of the institution, type of the institution)
 
 _When do I organize the geographical place / the dates in a class? And when do I split them and create another class?_
