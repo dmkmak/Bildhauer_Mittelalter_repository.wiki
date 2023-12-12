@@ -1,16 +1,16 @@
 This documentation contains explanations of the conceptual models:
 
 **person**
-includes all human beings. in this case: artists, donators, family members
+includes all human beings. in this case: artists, donators, owners, family members
 
 **artwork**
 inculdes all thri-dimensional artworks, for exemple: sculptures, altar pieces, portal decoration
 
 **organisation**
-inculdes all kind of organisations as: workshops, schools, family, church communitys
+inculdes all kind of organisations as: workshops, schools, family, church communities
 
 **geographical place**
-interesse an geographischer Verortung, Verdichtung, da sie Hinweise auf künstlerischen Austausch sein können.
+Geographical location of an artwork, this can be through the organisation, through a building or directly
 
 **birth and death**
-Dienen als Richtgrössen zur Aktivität verschiedener Personen.
+Birth and death are used to determine the period of creation
