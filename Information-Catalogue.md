@@ -1,24 +1,13 @@
 ## Information Catalogue
 
 ### Person
-* Name / Notname
-* Alternativer Name 1
-* Alternativer Name 2
-* Geburtsdatum (vor)
-* Geburtsdatum (um)
-* Geburtsort
-* Jahr des Todes (um)
-* Verstorben in
-
-
-### Verwandtschaft
-* Name des Vaters
-* Herkunft des Vaters
-* Name der Mutter
-* Herkunft der Mutter
-* Name Geschwister 1
-* Name Geschwister 2
-
+* name
+* auxiliary name 1
+* auxiliary name 1
+* date of birth (around)
+* place of birth
+* date of the death (around)
+* died in place
 
 ### Beziehung
 * Werkstatt
@@ -26,14 +15,26 @@
 * Umfeld
 * Schüler von
 
+### Artwork
+* name of the artwork 
+* type of the artwork 
+* iconography of the artwork 
 
-### Kunstwerk
-* Name des Kunstwerk 
-* Typ des Kunstwerks 
-* Bildthema des Kunstwerkes 
-* Produktionsort 
-* Aufbewahrungsort 
-* Stifter:in 
 
+### Relationship between objects
+Person is the artist of a specific work of art.
+Person is the creator of a specific work of art.
+Person is a member of a specific organisation.
+Artwork follows an iconographic programme.
+Artwork belongs to a specific art genre (type).
+Artwork was created for a specific institution.
+Institution is located in a specific place.
+Artwork is located in a place.
+Person is born in a place.
+Person is son of father/mother.
+Person learns from a person.
+Person learns in a workshop.
+Person lives in a place.
+Person works in a place.
 
 
