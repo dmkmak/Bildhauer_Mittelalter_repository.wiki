@@ -16,5 +16,15 @@ The structure of the Excel list was checked using seven different people. On the
 The question concerning the sculptors of the Middle Ages can be approached with a network analysis. These networks can be visualised on the one hand on the basis of documented personal relationships, but also on the basis of geographical overlaps or joint participation in buildings. It will be difficult to determine the pictorial themes of the individual works of art on the basis of Wikipedia entries. However, digital methods make it possible to visualise the complex interrelationships between people and works of art, which are connected in both a spatial and a temporal dimension.   
 
 ### Exploratory phase
+* [Research question and thesis]
+* [Problem definition]
 * [02 Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Information-Catalogue)
 
+### Creating the database
+* [03 Conceptual model: Commentary](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Conceptual-model:-Commentary)
+* [04 Logical or relational model](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/04-Logical-or-relational-model)
+
+### Queries and analysis of existing data
+* [05 Explorer DBpedia](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/05-Explorer-DBpedia)
+* [06 Importing data from DBpedia]
+* [07 View DBpedia data]
