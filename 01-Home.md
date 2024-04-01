@@ -17,5 +17,5 @@ The question concerning the sculptors of the Middle Ages can be approached with 
 
 ## [02 DBPedia list of sculptors](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/02-DBPedia-list-of-sculptors)
 
-## [Beziehung zwischen Objekten](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/Beziehung-zwischen-Objekten)
+## [[03 Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Information-Catalogue)
 
