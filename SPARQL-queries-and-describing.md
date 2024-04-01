@@ -1,1 +1,0 @@
-One or more wiki pages containing SPARQL queries and describing an example of process of gathering information useful for research purposes
