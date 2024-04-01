@@ -2,7 +2,7 @@ This catalogue contains a list of object classes, their properties and relations
 
 ***
 
-# ### Objects (with properties)
+# Objects (with properties)
 
 ### Person
 * name
