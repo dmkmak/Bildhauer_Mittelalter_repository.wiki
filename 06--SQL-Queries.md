@@ -1,1 +1,0 @@
-• One or two SQL views storing one or two significant SQL queries
