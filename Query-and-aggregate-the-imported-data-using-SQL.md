@@ -1,0 +1,1 @@
+Query and aggregate the imported data using SQL (optimally store the queries in a specific view) and export the result from the SQLite database to a CSV file, then import it into a spreadsheet program, and produce one or two visualizations (cf. the examples in this folder: [analyses_calc](https://github.com/Sciences-historiques-numeriques/astronomers/tree/main/analyses_calc))
