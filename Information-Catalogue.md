@@ -9,11 +9,12 @@
 * date of the death (around)
 * died in place
 
-### Beziehung
-* Werkstatt
-* Bauhütte
-* Umfeld
-* Schüler von
+### Relationship
+* workshop
+* medieval lodge (Bauhütte)
+* environment
+* student by
+* teacher by
 
 ### Artwork
 * name of the artwork 
