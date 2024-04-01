@@ -28,3 +28,4 @@ The question concerning the sculptors of the Middle Ages can be approached with 
 * [05 Explorer DBpedia](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/05-Explorer-DBpedia)
 * [06 Importing data from DBpedia]
 * [07 View DBpedia data]
+* [08 Analysis]
