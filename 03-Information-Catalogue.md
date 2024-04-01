@@ -1,6 +1,10 @@
 ## Information Catalogue
 This catalogue contains a list of object classes, their properties and relationships.
 
+***
+
+### Objects (with properties)
+
 ### Person
 * name
 * auxiliary name 1
