@@ -10,7 +10,8 @@
 
 
 
-**SELECT***
+
+**SELECT** *
 
 **FROM** o_artwork oa
 
