@@ -1,1 +1,0 @@
-MA-Seminar: Digital Methodology for Historical Research
