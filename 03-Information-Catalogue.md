@@ -1,4 +1,5 @@
 ## Information Catalogue
+This catalogue contains a list of object classes, their properties and relationships.
 
 ### Person
 * name
@@ -9,18 +10,22 @@
 * date of the death (around)
 * died in place
 
-### Relationship
-* workshop
-* medieval lodge (Bauhütte)
-* environment
-* student by
-* teacher by
+### Geographical place
+* name
+* latitude
+* longitude
 
 ### Artwork
 * name of the artwork 
 * type of the artwork 
 * iconography of the artwork 
 
+### Relationship
+* workshop
+* medieval lodge (Bauhütte)
+* environment
+* student by
+* teacher by
 
 ### Relationship between objects
 Person is the artist of a specific work of art.
