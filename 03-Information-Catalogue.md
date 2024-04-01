@@ -1,4 +1,3 @@
-## Information Catalogue
 This catalogue contains a list of object classes, their properties and relationships.
 
 ***
