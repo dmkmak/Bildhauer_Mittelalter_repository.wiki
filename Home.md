@@ -1,1 +1,1 @@
-Welcome to the Bildhauer_Mittelalter_repository wiki!
+The github repository was created on the occasion of the MA-Seminar: Digital Methodology for Historical Research with Dr Francesco Beretta in the autumn semester 2023 at the University of Fribourg.
