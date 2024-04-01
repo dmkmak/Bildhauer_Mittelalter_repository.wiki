@@ -15,7 +15,7 @@ The first step was to analyse the information in the individual Wikipedia entrie
 The structure of the Excel list was checked using seven different people. On the one hand, there is a group of people whose affiliation is proven ([Campionese](https://de.wikipedia.org/wiki/Campionesen_(K%C3%BCnstler))) and two  examples, which were chosen at random. This shows that the available information varies greatly depending on the person and that the dimensions of the Excel list are soon exhausted, making it almost impossible to organise it clearly. The greatest depth of information is provided by the works of art, whereby only one work of art was selected per person in the excel list, which inevitably means that the available information is compressed.
 The question concerning the sculptors of the Middle Ages can be approached with a network analysis. These networks can be visualised on the one hand on the basis of documented personal relationships, but also on the basis of geographical overlaps or joint participation in buildings. It will be difficult to determine the pictorial themes of the individual works of art on the basis of Wikipedia entries. However, digital methods make it possible to visualise the complex interrelationships between people and works of art, which are connected in both a spatial and a temporal dimension.   
 
-## [02 DBPedia list of sculptors](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/02-DBPedia-list-of-sculptors)
-
-## [03 Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Information-Catalogue)
+### Exploratory phase
+* [02 DBPedia list of sculptors](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/02-DBPedia-list-of-sculptors)
+* [03 Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Information-Catalogue)
 
