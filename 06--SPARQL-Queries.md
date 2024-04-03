@@ -26,9 +26,10 @@ WHERE {
 
 dbr:List_of_sculptors ?p ?o 
 
-  }
+}
 
 ***
+
 Selection of a single specific person
 
 SELECT *
@@ -36,7 +37,8 @@ SELECT *
 WHERE {
 
         ?artist rdfs:label "Niclas Gerhaert van Leyden"@en
-     }
+
+}
 
 ***
 
@@ -47,8 +49,11 @@ SELECT *
 WHERE {
 
         ?artist dbp:field "Sculpture" @en
-     }
+ 
+}
+
 ***
+
 Counts all entries for profession "Sculptor*".
 
 PREFIX dbr: <http://dbpedia.org/resource/>
@@ -61,6 +66,6 @@ SELECT (COUNT(*) as ?effectif)
 
 WHERE { ?thing_1 dbo:Profession dbr:Sculptor .
 
-      }
+}
 
-
+***
