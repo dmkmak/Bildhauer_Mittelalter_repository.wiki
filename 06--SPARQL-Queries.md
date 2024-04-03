@@ -11,6 +11,8 @@ WHERE {
 
 }
 
+***
+
 
 Search for all objects that are linked to the list of sculptors (PREFIX):
 
