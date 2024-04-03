@@ -34,6 +34,7 @@ Selection of a single specific person
 SELECT *
 
 WHERE {
+
         ?artist rdfs:label "Niclas Gerhaert van Leyden"@en
      }
 
@@ -44,6 +45,7 @@ Selection of a group of persons who are active in the "Sculpture" field.
 SELECT *
 
 WHERE {
+
         ?artist dbp:field "Sculpture" @en
      }
 
