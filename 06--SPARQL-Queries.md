@@ -10,3 +10,18 @@ WHERE {
 ?subjects <http://purl.org/dc/terms/subject> dbr:Category:Sculptors
 
 }
+
+
+Search for all objects that are linked to the list of sculptors (PREFIX):
+
+PREFIX dbr: <http://dbpedia.org/resource/>
+
+PREFIX dbo: <http://dbpedia.org/ontology/>
+
+SELECT ?p ?o 
+
+WHERE { 
+
+dbr:List_of_sculptors ?p ?o 
+
+  }
