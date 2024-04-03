@@ -27,3 +27,11 @@ WHERE {
 dbr:List_of_sculptors ?p ?o 
 
   }
+
+***
+Selection of a single specific person
+SELECT *
+WHERE
+     {
+        ?artist rdfs:label "Niclas Gerhaert van Leyden"@en
+     }
