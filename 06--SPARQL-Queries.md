@@ -92,9 +92,7 @@ SELECT *
 
 WHERE
 
-     {
-
-        ?artist dbp:field "Sculpture" @en ;
+     { ?artist dbp:field "Sculpture" @en ;
 
         dbp:name ?name ; 
 
