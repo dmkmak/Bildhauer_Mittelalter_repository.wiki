@@ -36,9 +36,7 @@ SELECT *
 WHERE
 
      {
-
         ?artist rdfs:label "Niclas Gerhaert van Leyden"@en
-
      }
 
 ***
@@ -50,8 +48,6 @@ SELECT *
 WHERE
 
      {
-
         ?artist dbp:field "Sculpture" @en
-
      }
 
