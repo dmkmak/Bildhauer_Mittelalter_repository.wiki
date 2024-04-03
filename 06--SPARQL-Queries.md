@@ -83,3 +83,21 @@ SELECT *
 WHERE { ?thing_1 dbo:occupation dbr:Sculptor .
 
       }
+
+***
+
+Selection of a group of people who are active in the "Sculpture" field. Query the names and works.
+
+SELECT *
+
+WHERE
+
+     {
+
+        ?artist dbp:field "Sculpture" @en ;
+
+        dbp:name ?name ; 
+
+        dbp:works ?works . 
+
+     }
