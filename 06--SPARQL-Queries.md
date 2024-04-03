@@ -48,4 +48,13 @@ WHERE {
 
         ?artist dbp:field "Sculpture" @en
      }
+***
+Counts all entries for profession "Sculptor*".
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+PREFIX dbp: <http://dbpedia.org/property/>
+SELECT (COUNT(*) as ?effectif)
+WHERE { ?thing_1 dbo:Profession dbr:Sculptor .
+      }
+
 
