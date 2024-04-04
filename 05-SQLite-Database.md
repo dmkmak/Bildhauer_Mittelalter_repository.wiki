@@ -18,3 +18,12 @@
 **FROM** o_artwork oa
 
 **WHERE** (artwork_name LIKE "%Madonna%") AND (fk_iconography LIKE "%Mutter%") ;
+
+***
+
+SELECT artwork_name, fk_iconography 
+
+FROM o_Artwork oa 
+
+ORDER BY artwork_name ;
+
