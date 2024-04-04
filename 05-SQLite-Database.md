@@ -27,3 +27,12 @@ FROM o_Artwork oa
 
 ORDER BY artwork_name ;
 
+
+***
+SELECT person_name, profession
+
+FROM o_Person op, r_Role rr  
+
+WHERE profession LIKE 'Sculptor';
+
+
