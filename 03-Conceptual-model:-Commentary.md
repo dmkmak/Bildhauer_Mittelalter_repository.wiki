@@ -3,7 +3,7 @@ This documentation contains explanations of the conceptual models:
 ## **Person**
 Includes all human beings. This is an object class (persistent item).
 
-## Propriétés
+**Propriétés**
 Contains all kind of names like "name", "auxiliary names" to identify the specific human being. 
 
 
