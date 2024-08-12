@@ -1,6 +1,6 @@
 The github repository was created on the occasion of the MA-Seminar: Digital Methodology for Historical Research with Dr Francesco Beretta in the autumn semester 2023 at the University of Fribourg.
 
-Sculptors in the Middle Ages
+# Sculptors in the Middle Ages
 The starting point for this study is a list of medieval sculptors available on Wikipedia https://de.wikipedia.org/wiki/Kategorie:Bildhauer_des_Mittelalters
 
 Research question and thesis
