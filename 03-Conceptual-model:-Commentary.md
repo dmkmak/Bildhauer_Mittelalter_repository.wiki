@@ -14,6 +14,9 @@ Includes all categories of thri-dimensional artworks
 Type of the Artwork, definition (for example: "Ädikula" or "Altarschranke")
 
 
+## **Iconography**
+Iconography of the Artwork, definition (for example: "Christus Pantokrator")
+
 ## **Person**
 Includes all human beings. This is an object class (persistent item).
 
