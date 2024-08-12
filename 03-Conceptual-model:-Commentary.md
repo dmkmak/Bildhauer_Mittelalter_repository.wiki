@@ -2,9 +2,16 @@ This documentation contains explanations of the conceptual models:
 
 ## **Artwork**
 inculdes all thri-dimensional artworks, for exemple: sculptures, altar pieces, portal decoration
+
 **Propriétés**
 Name of the Artwork
 
+
+## **Type of Artwork**
+Includes all categories of thri-dimensional artworks
+
+**Propriétés**
+Type of the Artwork, definition (for example: "Ädikula" or "Altarschranke"
 
 
 ## **Person**
