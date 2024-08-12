@@ -22,14 +22,19 @@ The structure of the Excel list was checked using seven different people. On the
 [02 Information Catalogue](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Information-Catalogue)
 
 
+
 ### Creating the database
 [03 Conceptual model: Commentary](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/03-Conceptual-model:-Commentary)
 
 [04 Logical or relational model](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/04-Logical-or-relational-model)
 
 
+
 ### Queries and analysis of existing data
 [05 Explorer DBpedia](https://github.com/dmkmak/Bildhauer_Mittelalter_repository/wiki/05-Explorer-DBpedia)
+
 [06 Importing data from DBpedia]
+
 [07 View DBpedia data]
+
 [08 Analysis]
