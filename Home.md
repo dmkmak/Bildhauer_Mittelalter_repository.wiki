@@ -1,8 +1,5 @@
 The github repository was created on the occasion of the MA-Seminar: Digital Methodology for Historical Research with Dr Francesco Beretta in the autumn semester 2023 at the University of Fribourg.
 
-# Sculptors in the Middle Ages
-The starting point for this study is a list of medieval sculptors available on Wikipedia https://de.wikipedia.org/wiki/Kategorie:Bildhauer_des_Mittelalters
-
 ### Research question and thesis
 In the Middle Ages, sculptors usually worked in workshops or other organisations, moved from commission to commission and rarely left their names behind. Nevertheless, there are quite a few artists' biographies that we can trace today based on inscriptions and their artistic production; these artists are known by name or have been given auxiliary names by historians. The aim of the exercise is to visualise the paths and contacts of these individual artists. This information helps to find out the context in which innovative pictorial programmes were created and how artists transported them from place to place.
 
