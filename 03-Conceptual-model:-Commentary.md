@@ -1,9 +1,11 @@
 This documentation contains explanations of the conceptual models:
 
-**Person**
+# **Person**
 Includes all human beings. This is an object class (persistent item).
-### Propriétés
+
+## ### Propriétés
 Contains all kind of names like "name", "auxiliary names" to identify the specific human being. 
+
 
 **Role**
 Contains the profession or another form of involvement. This is an object class (persistent item).
