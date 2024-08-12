@@ -11,7 +11,7 @@ Name of the Artwork
 Includes all categories of thri-dimensional artworks
 
 **Propriétés**
-Type of the Artwork, definition (for example: "Ädikula" or "Altarschranke"
+Type of the Artwork, definition (for example: "Ädikula" or "Altarschranke")
 
 
 ## **Person**
