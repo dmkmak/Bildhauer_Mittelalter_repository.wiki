@@ -13,8 +13,8 @@ WHERE {
 }
 ```
 ***
-
 Search for all objects that are linked to the list of sculptors (PREFIX):
+```
 
 PREFIX dbr: <http://dbpedia.org/resource/>
 
@@ -27,10 +27,12 @@ WHERE {
 dbr:List_of_sculptors ?p ?o 
 
 }
+```
 
 ***
 
 Selection of a single specific person
+```
 
 SELECT *
 
@@ -39,8 +41,10 @@ WHERE {
         ?artist rdfs:label "Niclas Gerhaert van Leyden"@en
 
 }
+```
 
 ***
+```
 
 Selection of a group of persons who are active in the "Sculpture" field.
 
@@ -51,6 +55,7 @@ WHERE {
         ?artist dbp:field "Sculpture" @en
  
 }
+```
 
 ***
 
@@ -67,6 +72,7 @@ SELECT (COUNT(*) as ?effectif)
 WHERE { ?thing_1 dbo:Profession dbr:Sculptor .
 
 }
+```
 
 ***
 
@@ -87,6 +93,7 @@ WHERE { ?thing_1 dbo:occupation dbr:Sculptor .
 ***
 
 Selection of a group of people who are active in the "Sculpture" field. Query the names and works.
+```
 
 SELECT *
 
