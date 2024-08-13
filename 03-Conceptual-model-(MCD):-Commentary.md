@@ -3,28 +3,28 @@ This documentation contains explanations of the conceptual models:
 ## **Artwork**
 Inculdes all thri-dimensional artworks. This is an object class (persistent item).
 
-** Properties**
+**Properties**
 Name of the Artwork
 
 
 ## **Type of Artwork**
 Includes all categories of thri-dimensional artworks. This is an object class (persistent item).
 
-** Properties**
+**Properties**
 Type of the Artwork, definition (for example: "Ädikula" or "Altarschranke")
 
 
 ## **Iconography**
 Iconographic description. This is an object class (persistent item).
 
-** Properties**
+**Properties**
 Iconographic description (for example: "The scroll of heaven"), definition (for example: "Part of the Last Judgement")
 
 
 ## **Person**
 Includes all human beings. This is an object class (persistent item).
 
-** Properties**
+**Properties**
 Contains all kind of names like "name", "auxiliary names" to identify the specific human being. 
 
 
@@ -36,7 +36,7 @@ Example:
 Theodoros Metochites > founder (from 1310-1317) > Chora Monastery 
 Theodoros Metochites / Theoleptos > monk (from 1330-1332) > Chora Monastery
 
-** Properties**
+**Properties**
 Includes type of involvement / function name (for example: master builder), profession (for example: stonemason), begin date, end date, note
 
 
@@ -44,35 +44,35 @@ Includes type of involvement / function name (for example: master builder), prof
 Identifies the belonging of a larger organisational unit. This is a temporal class (temporal entity) (?)
 Inculdes all kind of organisations as: workshops, schools, family, church communities.
 
-** Properties**
+**Properties**
 Name of the instituion/organisation
 
 
 ## **Type of the Organisation**
 Explains the type of the organisation. The separation of "Organisation" allows us to work with categories that are repeated regularly.
 
-** Properties**
+**Properties**
 Type of organisation
 
 
 ## **Geographical place**
 Geographical and physical location of an artwork, this can be through the organisation, through a building or directly. This is an object class (persistent item).
 
-** Properties**
+**Properties**
 Name, longitude, latitude
 
 
 ## **Birth**
 Birth and death are used to determine the period of creation. This is a temporal class (temporal entity). 
 
-** Properties**
+**Properties**
 Date (in ISO 8601)
 
 
 ## **Death**
 Birth and death are used to determine the period of creation. This is a temporal class (temporal entity)
 
-** Properties**
+**Properties**
 Date (in ISO 8601)
 
 ## **Membership**
