@@ -14,7 +14,24 @@ This search query returns four results, it leads to three individual sculptors, 
 This dynamic list of sculptors is as comprehensive as possible and contains sculptors of all genders and from all eras. In addition to the name, the entries also contain information on the year of birth, year of death and origin.
 
 ***
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT (COUNT(*) as ?eff)
+WHERE { 
+dbr:List_of_sculptors ?p ?o1.
+?o1 a dbo:Person;
+  dbp:birthDate ?birthDate.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+FILTER ( (?birthYear >= 200
+            && ?birthYear < 2000 ) ) 
+      }
 
+```
+Count the birth dates of the sculptors
+
+***
 ```
 
 PREFIX dbr: <http://dbpedia.org/resource/>
