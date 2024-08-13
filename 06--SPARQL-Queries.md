@@ -60,6 +60,7 @@ WHERE {
 ***
 
 Counts all entries for profession "Sculptor*".
+```
 
 PREFIX dbr: <http://dbpedia.org/resource/>
 
@@ -77,6 +78,7 @@ WHERE { ?thing_1 dbo:Profession dbr:Sculptor .
 ***
 
 Lists all entries for occupation "Sculptor*
+```
 
 PREFIX dbr: <http://dbpedia.org/resource/>
 
@@ -89,6 +91,7 @@ SELECT *
 WHERE { ?thing_1 dbo:occupation dbr:Sculptor .
 
       }
+```
 
 ***
 
@@ -106,3 +109,4 @@ WHERE
         dbp:works ?works . 
 
      }
+```
