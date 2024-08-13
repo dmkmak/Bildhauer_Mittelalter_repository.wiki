@@ -29,11 +29,12 @@ Contains all kind of names like "name", "auxiliary names" to identify the specif
 
 
 ## **Role**
-Refers to the role of involvement in a specific sculptural project. This is a temporal class (temporal entity)
+Refers to the role of involvement in a specific sculptural project. This is a temporal class (temporal entity).
 As the person is separated from the role, one and the same person can take on different roles (even in a specific project).
 
 Example: 
 Theodoros Metochites > founder (from 1310-1317) > Chora Monastery 
+
 Theodoros Metochites / Theoleptos > monk (from 1330-1332) > Chora Monastery
 
 **Properties**
