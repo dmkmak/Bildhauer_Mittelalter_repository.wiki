@@ -1,1 +1,0 @@
-A CSV file exported from the database thanks to an SQL query, including a basic visualization in a spreadsheet program
