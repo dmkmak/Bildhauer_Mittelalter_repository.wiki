@@ -1,1 +1,1 @@
-• Exporting the results of some queries in TSV format, and importing them into the SQLite database in the form of one table per TSV (or CSV) file exported
+The exported documents and the visualization in a table can be found [here](https://github.com/dmkmak/Bildhauer_Mittelalter_repository.git)
