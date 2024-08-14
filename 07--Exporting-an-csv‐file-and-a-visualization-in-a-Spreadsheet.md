@@ -1,0 +1,1 @@
+The exported documents and the visualization in a spreadsheet can be found [here](https://github.com/dmkmak/Bildhauer_Mittelalter_repository.git)
