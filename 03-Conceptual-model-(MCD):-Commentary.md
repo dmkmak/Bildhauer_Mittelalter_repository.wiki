@@ -1,5 +1,7 @@
 This documentation contains explanations of the conceptual models:
 
+# Object classes
+
 ## **Artwork**
 Inculdes all thri-dimensional artworks. This is an object class (persistent item).
 
@@ -27,6 +29,15 @@ Includes all human beings. This is an object class (persistent item).
 **Properties**
 Contains all kind of names like "name", "auxiliary names" to identify the specific human being. 
 
+
+## **Geographical place**
+Geographical and physical location of an artwork, this can be through the organisation, through a building or directly. This is an object class (persistent item).
+
+**Properties**
+Name, longitude, latitude
+
+
+# temporal classes 
 
 ## **Role**
 Refers to the role of involvement in a specific sculptural project. This is a temporal class (temporal entity).
@@ -56,13 +67,6 @@ Explains the type of the organisation. The separation of "Organisation" allows u
 Type of organisation
 
 
-## **Geographical place**
-Geographical and physical location of an artwork, this can be through the organisation, through a building or directly. This is an object class (persistent item).
-
-**Properties**
-Name, longitude, latitude
-
-
 ## **Birth**
 Birth and death are used to determine the period of creation. This is a temporal class (temporal entity). 
 
@@ -78,8 +82,9 @@ Date (in ISO 8601)
 
 ## **Membership**
 Explains the relation between person and organisation (family, institution, workshop …).
-The addressee of a work of art. The separation of role and addressee makes it possible for one and the same person to be the architect (role) and owner (member of an ecclesiastical institution).
+The addressee of a work of art. The separation of role and addressee makes it possible for one and the same person to be the architect (role) and owner (member of an ecclesiastical institution). This is a temporal class (temporal entity)
 
+# Relationship
 ## **Built for**
 "Built for" can connect a single artwork to multiple (or a single) organisations.
 If an artwork is built for multiple organisations, the link is created from a specific artwork to multiple organisations. This is a temporal class (temporal entity)
