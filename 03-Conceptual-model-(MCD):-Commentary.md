@@ -80,14 +80,14 @@ Birth and death are used to determine the period of creation. This is a temporal
 **Properties**
 Date (in ISO 8601)
 
-## **Membership**
-Explains the relation between person and organisation (family, institution, workshop …).
-The addressee of a work of art. The separation of role and addressee makes it possible for one and the same person to be the architect (role) and owner (member of an ecclesiastical institution). This is a temporal class (temporal entity)
 
-# Relationship
 ## **Built for**
 "Built for" can connect a single artwork to multiple (or a single) organisations.
 If an artwork is built for multiple organisations, the link is created from a specific artwork to multiple organisations. This is a temporal class (temporal entity)
+
+## **Membership**
+Explains the relation between person and organisation (family, institution, workshop …).
+The addressee of a work of art. The separation of role and addressee makes it possible for one and the same person to be the architect (role) and owner (member of an ecclesiastical institution). This is a temporal class (temporal entity)
 
 
 
