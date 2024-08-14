@@ -1,36 +1,20 @@
+
+***
+
+Auswahl aller Kunstwerke, die den Begriff "Madonna" im Titel tragen.
 ```
-**SELECT** artwork_name AS Name
+SELECT artwork_name
 
-**FROM** o_artwork oa 
+FROM o_artwork oa
 
-**WHERE** artwork_name LIKE "%Madonna%" ;
+WHERE artwork_name LIKE "%Madonna%" ;
 ```
 
 
 ***
-
-
+Auswahl aller Personen, deren Beruf "Bildhauer ist:
 ```
-**SELECT** *
-
-**FROM** o_artwork oa
-
-**WHERE** (artwork_name LIKE "%Madonna%") AND (fk_iconography LIKE "%Mutter%") ;
-```
-
-***
-```
-SELECT artwork_name, fk_iconography 
-
-FROM o_Artwork oa 
-
-ORDER BY artwork_name ;
-```
-
-
-***
-```
-SELECT person_name, profession
+SELECT person_name, auxiliary_name_1, auxiliary_name_2 profession
 
 FROM o_Person op, r_Role rr  
 
@@ -118,6 +102,7 @@ ON (pk_artwork_type = fk_type_artwork) ON (pk_iconography = fk_iconography)
 WHERE icon_defintion = "Madonna" ;
 ```
 
+Die gespeicherten Abfragen finden Sie [hier](https://github.com/dmkmak/Bildhauer_Mittelalter_repository.git)
 
 
 
