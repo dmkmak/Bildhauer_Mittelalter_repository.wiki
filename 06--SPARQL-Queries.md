@@ -127,7 +127,10 @@ WHERE
 
         dbp:name ?name ; 
 
-        dbp:works ?works . 
+        dbp:birthPlace ?birthPlace ;
+
+        dbp:works ?works.
+        
 
      }
 ```
