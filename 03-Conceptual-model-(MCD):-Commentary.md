@@ -37,7 +37,7 @@ Geographical and physical location of an artwork, this can be through the organi
 Name, longitude, latitude
 
 
-# temporal classes 
+# Temporal entities 
 
 ## **Role**
 Refers to the role of involvement in a specific sculptural project. This is a temporal class (temporal entity).
